@@ -5,8 +5,12 @@
   "author": "iniestarchen",
   "license": "Apache-2.0",
   "description": "Find the hidden period s=11 of a 2-to-1 function with exponential quantum speedup.",
+  "owner": "openqc",
+  "scope": "catalog",
+  "access": "open",
+  "implementation_mode": "catalog_synced",
   "industries": [
-    "education"
+    "foundational"
   ],
   "techniques": [
     "gate"
@@ -20,9 +24,10 @@
     "period-finding",
     "exponential-speedup"
   ],
-  "access": "open",
-  "source": "official",
   "metadata": {
     "year_introduced": 1994
-  }
+  },
+  "circuit_qasm_path": "circuit.qasm",
+  "template_path": "template.py",
+  "status": "available"
 }
